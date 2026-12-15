@@ -95,17 +95,17 @@ This analysis turns raw patient data into actionable screening priorities. Inste
 ## Project Structure
 
 - diabetes-health-analysis/
-    - LICENSE
     - README.md
     - data/
         - health_classification_diabetes.csv
     - notebooks/
-        - diabetes_eda.ipynb
+        - Diabetes_Analysis.ipynb
     - visuals/
-        - fig1_diagnosis_count.png
-        - fig2_hba1c.png
-        - fig3_glucose.png
-        - fig4_bmi.png
-        - fig5_physical_activity.png
-    - Diabetes_Report_1.docx
+        - 1_diagnosis_count.png
+        - 2_hba1c.png
+        - 3_glucose.png
+        - 4_bmi.png
+        - 5_physical_activity.png
+    - Diabetes_Report.docx
     - requirements.txt
+  
