@@ -50,26 +50,29 @@ Additional findings:
 
 ## Visual Analysis
 
-## Visual Analysis
-
 ### Figure 1: Diabetes Diagnosis Count
 ![Diabetes Diagnosis Count](visuals/1_diagnosis_count.png)
+
 Only 81 out of 1,500 patients have diabetes. The dataset is highly imbalanced.
 
 ### Figure 2: HbA1c by Diabetes Diagnosis
 ![HbA1c by Diabetes Diagnosis](visuals/2_hb1ac.png)
+
 Diabetic patients have clearly higher HbA1c (5.83 vs 4.83). This is the strongest signal.
 
 ### Figure 3: Glucose by Diabetes Diagnosis
 ![Glucose by Diabetes Diagnosis](visuals/3_glucose.png)
+
 Diabetic patients have higher glucose (114.9 vs 96.9).
 
 ### Figure 4: BMI by Diabetes Diagnosis
 ![BMI by Diabetes Diagnosis](visuals/4_bmi.png)
+
 Diabetic patients have higher BMI (32.7 vs 26.6) - on average in the obese range.
 
 ### Figure 5: Physical Activity by Diabetes Diagnosis
 ![Physical Activity by Diabetes Diagnosis](visuals/5_physical_activity.png)
+
 Diabetic patients exercise less (2.9 vs 3.7 hours per week).
 
 > All charts are boxplots comparing group 0 (No Diabetes) vs group 1 (Diabetes)
