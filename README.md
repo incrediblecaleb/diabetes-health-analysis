@@ -93,6 +93,7 @@ This analysis turns raw patient data into actionable screening priorities. Inste
 
 ## Project Structure
 diabetes-health-analysis/
+├── README.md
 ├── data/
 │   └── health_classification_diabetes.csv
 ├── notebooks/
@@ -104,4 +105,4 @@ diabetes-health-analysis/
 │   ├── fig4_bmi.png
 │   └── fig5_physical_activity.png
 ├── Diabetes_Report_1.docx
-└── README.md
+└── requirements.txt
