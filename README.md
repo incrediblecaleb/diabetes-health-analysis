@@ -91,7 +91,29 @@ This analysis turns raw patient data into actionable screening priorities. Inste
 - This analysis shows **association, not causation**
 - Dataset does not include diet, medication, or duration of diabetes
 
-## Project Structure
+## ▶️ How to Run This Project Locally
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/<your-username>/diabetes-health-analysis.git
+   cd diabetes-health-analysis
+   ```
+
+2. **Install dependencies**
+   ```bash
+   pip install pandas numpy matplotlib seaborn jupyter
+   ```
+
+3. **Create the images folder** (used to store exported chart images)
+   ```bash
+   mkdir -p visuals
+   ```
+
+4. **Launch the notebook**
+   ```bash
+   jupyter notebook Diabetes_Analysis.ipynb
+   ```
+
 ## Project Structure
 
 - diabetes-health-analysis/
