@@ -57,7 +57,7 @@ Additional findings:
 Only 81 out of 1,500 patients have diabetes. The dataset is highly imbalanced.
 
 ### Figure 2: HbA1c by Diabetes Diagnosis
-![HbA1c by Diabetes Diagnosis](visuals/2_hba1c.png)
+![HbA1c by Diabetes Diagnosis](visuals/2_hb1ac.png)
 Diabetic patients have clearly higher HbA1c (5.83 vs 4.83). This is the strongest signal.
 
 ### Figure 3: Glucose by Diabetes Diagnosis
