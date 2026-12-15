@@ -92,17 +92,20 @@ This analysis turns raw patient data into actionable screening priorities. Inste
 - Dataset does not include diet, medication, or duration of diabetes
 
 ## Project Structure
-diabetes-health-analysis/
-├── README.md
-├── data/
-│   └── health_classification_diabetes.csv
-├── notebooks/
-│   └── diabetes_eda.ipynb
-├── visuals/
-│   ├── fig1_diagnosis_count.png
-│   ├── fig2_hba1c.png
-│   ├── fig3_glucose.png
-│   ├── fig4_bmi.png
-│   └── fig5_physical_activity.png
-├── Diabetes_Report_1.docx
-└── requirements.txt
+## Project Structure
+
+- diabetes-health-analysis/
+    - LICENSE
+    - README.md
+    - data/
+        - health_classification_diabetes.csv
+    - notebooks/
+        - diabetes_eda.ipynb
+    - visuals/
+        - fig1_diagnosis_count.png
+        - fig2_hba1c.png
+        - fig3_glucose.png
+        - fig4_bmi.png
+        - fig5_physical_activity.png
+    - Diabetes_Report_1.docx
+    - requirements.txt
